@@ -1,0 +1,11 @@
+# waveforms / sim outputs
+*.vcd
+*.wlf
+*.fst
+*.log
+
+# build / temp
+build/
+*.o
+*.out
+*.exe
